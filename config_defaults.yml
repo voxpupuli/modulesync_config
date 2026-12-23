@@ -31,7 +31,7 @@ Gemfile:
   required:
     ':test':
       - gem: voxpupuli-test
-        version: '~> 14.0'
+        version: '~> 15.0'
       - gem: puppet_metadata
         version: '~> 6.4'
     ':development':
